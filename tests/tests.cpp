@@ -108,7 +108,7 @@ TEST(FigureTest, Polymorphism) {
         totalArea += static_cast<double>(*figures[i]);
     }
     
-    EXPECT_DOUBLE_EQ(totalArea, 6.0 + 16.0 + 8.0); // 6 + 16 + 8
+    EXPECT_DOUBLE_EQ(totalArea, 6.0 + 16.0 + 8.0); 
 }
 
 TEST(FigureTest, CloneOperation) {
